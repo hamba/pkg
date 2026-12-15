@@ -1,6 +1,6 @@
 module github.com/hamba/pkg/v2
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/hamba/logger/v2 v2.10.1
